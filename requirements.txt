@@ -5,6 +5,14 @@ pandas
 scikit-learn
 Pillow
 matplotlib
-gradio>=4.0
+gradio>=6.0
+pywebview
+pydicom>=3.0
+pylibjpeg
+pylibjpeg-libjpeg
+pylibjpeg-openjpeg
 fpdf2
 markdown
+pytest
+pytest-cov
+psutil
