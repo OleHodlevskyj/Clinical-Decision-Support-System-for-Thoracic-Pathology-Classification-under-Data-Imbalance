@@ -8,6 +8,13 @@ data/
 
 # Висновки, графіки та PDF — лише локально
 results/
+src/md2pdf.py
+src/make_kaggle_cell.py
+kaggle_cell.py
+
+# Завантажені з Kaggle архіви й копії коду всередині них
+*.zip
+models/*/src/
 
 # Python
 __pycache__/
@@ -15,6 +22,9 @@ __pycache__/
 .venv/
 venv/
 .ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Секрети
 kaggle.json
